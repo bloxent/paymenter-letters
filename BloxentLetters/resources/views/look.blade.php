@@ -1,0 +1,1 @@
+<div><p style="margin-bottom: .75rem"><strong>{{ $title }}</strong></p><iframe sandbox title="Letter" srcdoc="{{ $html }}" style="width: 100%; height: 70vh; border: 0; border-radius: .75rem; background: #fff"></iframe></div>
