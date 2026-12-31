@@ -20,7 +20,7 @@ use Paymenter\Extensions\Others\BloxentLetters\Models\Reader;
 #[ExtensionMeta(
     name: 'Letters',
     description: 'News by e-mail, reminders and letters that go out by themselves, in one look with everything your shop sends.',
-    version: '1.0.0',
+    version: '1.0.1',
     author: 'Bloxent by Zrzur',
     url: 'https://github.com/bloxent/paymenter-letters',
     icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSI4IiB5PSIyNCIgd2lkdGg9IjExMiIgaGVpZ2h0PSI4MiIgcng9IjE2IiBmaWxsPSIjOEU4N0UwIi8+PHBhdGggZD0iTTE2IDk4TDUyIDY0SDc2TDExMiA5OGExNiAxNiAwIDAgMS04IDhIMjRhMTYgMTYgMCAwIDEtOC04WiIgZmlsbD0iIzU3NTE5OSIvPjxwYXRoIGQ9Ik0xMCAzNGExNiAxNiAwIDAgMSAxNC0xMEgxMDRhMTYgMTYgMCAwIDEgMTQgMTBMNzQgNzFhMTYgMTYgMCAwIDEtMjAgMFoiIGZpbGw9IiNGMkFCNjIiLz48L3N2Zz4=',
