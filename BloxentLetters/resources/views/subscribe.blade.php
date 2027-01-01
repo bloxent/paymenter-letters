@@ -12,4 +12,5 @@
             <livewire:bxletters.join />
         @endif
     </section>
+    @if (auth()->check() && Paymenter\Extensions\Others\BloxentLetters\Ways::any()) <livewire:bxletters.phone /> @endif
 </div>

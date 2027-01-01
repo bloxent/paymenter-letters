@@ -29,4 +29,28 @@ class Ready
 
         return count($missing);
     }
+
+    public const array TONGUES = ['en' => 'English', 'ar' => 'العربية', 'de' => 'Deutsch', 'es' => 'Español', 'fr' => 'Français', 'ru' => 'Русский', 'zh' => '中文'];
+
+    public static function tongue(string $one): string
+    {
+        $one = strtolower(substr($one, 0, 2));
+
+        return isset(self::TONGUES[$one]) ? $one : 'en';
+    }
+
+    /** A letter of the shop itself, well written, or null when we do not know it. */
+    public static function own(string $key, string $tongue): ?array
+    {
+        if (! $known = Own::KNOWN[$key] ?? null) {
+            return null;
+        }
+        $say = fn (string $what): string => __("bxletters::w.o_{$key}_$what", [], $tongue);
+        $extra = $known['has'] ? [['type' => $known['has'][0], 'data' => []]] : [];
+
+        return ['subject' => $say('subject'), 'title' => $say('subject'), 'words' => rtrim($say('text'), ':： '), 'parts' => [
+            ['type' => 'text', 'data' => ['text' => '<h2>'.e($say('subject')).'</h2><p>'.e($say('text')).'</p>']], ...$extra,
+            ['type' => 'button', 'data' => ['label' => $say('button'), 'to' => 'it']],
+        ]];
+    }
 }
